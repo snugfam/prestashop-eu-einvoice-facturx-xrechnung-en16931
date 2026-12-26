@@ -5,6 +5,9 @@
 [![PHP 8.1-8.4](https://img.shields.io/badge/PHP-8.1--8.4-4F5D95?style=flat-square)](#)
 [![Zero Monthly Fees](https://img.shields.io/badge/SaaS%20%2F%20API%20Fees-%E2%82%AC0%2Fmonth-137333?style=flat-square)](#)
 
+- [Buy Full PrestaShop 8 & 9 Module — €59 EUR (Instant Download via Freemius)](https://checkout.freemius.com/app/50970/plan/90481/licenses/1/currency/eur/)
+- [Buy Full PrestaShop 8 & 9 Module — $59 USD (Instant Download via Freemius)](https://checkout.freemius.com/app/50970/plan/90481/licenses/1/)
+
 Open-source **EN 16931 XML / Hybrid PDF/A-3b validation toolkit & golden reference samples** + official product hub for **`snugeueinvoice`** — the 100% self-hosted **Factur-X 1.07 (France), ZUGFeRD 2.3 (Germany/Austria), XRechnung 3.0 (CII & UBL) & Peppol BIS Billing 3.0 UBL** module for **PrestaShop 8 & PrestaShop 9**.
 
 ---
@@ -48,4 +51,6 @@ python tools/verify_en16931_invoice.py samples/sample_xrechnung30_de_ubl.xml
 - **Italiano :** Modulo **Fattura Elettronica Europea EN 16931 (Factur-X, ZUGFeRD, XRechnung e Peppol UBL)** per PrestaShop 8 e 9 senza canoni mensili.
 
 ### Commercial Licensing & Support
+- [Buy Full PrestaShop 8 & 9 Module — €59 EUR (Instant Download via Freemius)](https://checkout.freemius.com/app/50970/plan/90481/licenses/1/currency/eur/)
+- [Buy Full PrestaShop 8 & 9 Module — $59 USD (Instant Download via Freemius)](https://checkout.freemius.com/app/50970/plan/90481/licenses/1/)
 - Contact & Enterprise Licensing: **`admin@snugfam.com`** | Publisher: **Snugfam** (`https://github.com/snugfam`)
